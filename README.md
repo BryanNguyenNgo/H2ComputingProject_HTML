@@ -1,0 +1,1 @@
+Hi guys, this is my first html project, that I learnt in H2 Computing Class. I am proud of this project because I used the knowledge learnt in class to teach the peoples about animal farm and how we can learn from this. Thanks!
